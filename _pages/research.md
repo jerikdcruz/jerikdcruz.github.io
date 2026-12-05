@@ -30,7 +30,7 @@ which blur the boundaries between the public and private sectors and cede policy
 </p>
 
 <div style="margin: 1.5em 0;">
-{% include figure.liquid path="assets/pdf/APSR validation plot - repel (1).pdf" class="img-fluid rounded z-depth-1" loading="lazy" caption="Mapping industrial policy structures across 117 GATT/WTO members, 1989-2010." %}
+{% include figure.liquid path="assets/img/WWW.jpg" class="img-fluid rounded z-depth-1" loading="lazy" caption="Mapping industrial policy structures across 117 GATT/WTO members, 1989-2010." %}
 </div>
 
 <p>
