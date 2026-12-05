@@ -74,7 +74,7 @@ This course provides an introduction to the fundamental economic problems and is
 --- 
 
 <details>
-<summary> Introduction to R and Data Analysis <i>(Instructor)</i> </summary>
+<summary> Workshop: Introduction to R and Data Analysis <i>(Instructor)</i> </summary>
 <br>
 This course provides introductory training in R, a leading programming language and analytical package for data science. It is intended for those with limited or no previous experience with the said software. At the end of the course, participants should be familiar with the basic features and powerful statistical tools of R; and Gain a working knowledge and experience on how to undertake basic research in social sciences using linear regression analysis in R.
 
